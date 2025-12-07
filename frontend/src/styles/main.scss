@@ -1,0 +1,78 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+}
+
+/* 布局 */
+.layout {
+  display: flex;
+  height: 100%;
+  
+  .sidebar {
+    width: 220px;
+    background: #304156;
+  }
+  
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    
+    .header {
+      height: 60px;
+      background: #fff;
+      border-bottom: 1px solid #dcdfe6;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+    
+    .content {
+      flex: 1;
+      padding: 20px;
+      overflow: auto;
+      background: #f0f2f5;
+    }
+  }
+}
+
+/* 卡片 */
+.card {
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+  
+  .card-header {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* 进度条 */
+.progress-section {
+  margin: 20px 0;
+  
+  .progress-item {
+    margin-bottom: 12px;
+    
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+  }
+}
